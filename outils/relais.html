@@ -8,13 +8,14 @@
 (async () => {
   const etat = document.getElementById('etat');
   const noms = (new URLSearchParams(location.search).get('f') || '').split(',').filter(n => /^[A-Za-z0-9_.-]+\.(jpg|png)$/.test(n));
-  if (!window.opener) { etat.textContent = 'Aucune fenêtre à alimenter.'; return; }
+  const cible = window.opener || (window.parent !== window ? window.parent : null);
+  if (!cible) { etat.textContent = 'Aucune fenêtre à alimenter.'; return; }
   for (const n of noms) {
     const r = await fetch('../images/' + n);
     const buf = await r.arrayBuffer();
-    window.opener.postMessage({ sds: true, nom: n, type: r.headers.get('content-type'), buf }, 'https://www.facebook.com', [buf]);
+    cible.postMessage({ sds: true, nom: n, type: r.headers.get('content-type'), buf }, 'https://www.facebook.com', [buf]);
   }
-  window.opener.postMessage({ sds: true, fini: true }, 'https://www.facebook.com');
+  cible.postMessage({ sds: true, fini: true }, 'https://www.facebook.com');
   etat.textContent = 'Images transmises (' + noms.length + ').';
 })();
 </script>
