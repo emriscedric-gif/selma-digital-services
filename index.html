@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selma Digital Services · Impression, image de marque et applications à Bertoua</title>
+<meta name="description" content="Banderoles, roll-ups, tasses personnalisées, cadres photo, flocage, logos, cartes de visite, sites web et applications Android. Devis gratuit sur WhatsApp : 698 50 77 80 / 653 07 01 37.">
+<meta property="og:title" content="Selma Digital Services">
+<meta property="og:description" content="Impression, image de marque et applications sur mesure. Devis gratuit sur WhatsApp.">
+<meta property="og:image" content="images/SDS-Main.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#071735">
+<link rel="icon" href="images/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--nuit:#071735;--bleu:#0e2552;--trait:#1d3f7d;--cyan:#29c4f6;--action:#1e88e5;--texte:#c9d8f2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--nuit);color:#fff;font-family:Montserrat,Arial,sans-serif;line-height:1.5}
+img{max-width:100%;display:block}
+a{color:var(--cyan)}
+.conteneur{max-width:1140px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:rgba(7,23,53,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--trait)}
+.barre{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 20px;max-width:1140px;margin:0 auto}
+.barre img{height:46px;width:auto}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px}
+nav a:hover{background:var(--bleu)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--action);color:#fff;text-decoration:none;font-weight:800;padding:14px 22px;border-radius:14px;min-height:48px}
+.btn:hover{background:#1976d2}
+.btn.clair{background:transparent;border:2px solid var(--cyan);color:#fff}
+.btn svg{flex:none}
+section{padding:72px 0}
+.surtitre{color:var(--cyan);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:14px;margin:0 0 10px}
+h1{font-size:clamp(38px,6.5vw,68px);line-height:1.04;font-weight:900;letter-spacing:-1px;margin:0 0 18px}
+h2{font-size:clamp(28px,4vw,44px);line-height:1.1;font-weight:900;margin:0 0 14px}
+h3{margin:0 0 8px;font-size:21px;font-weight:800}
+.intro{font-size:clamp(18px,2.2vw,22px);color:var(--texte);max-width:720px;margin:0 0 28px}
+.accueil{padding:64px 0 56px}
+.accueil .grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px;align-items:center}
+.accueil h1 span{color:var(--cyan)}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.accueil .visuel{border-radius:22px;overflow:hidden;border:1px solid var(--trait)}
+.cartes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.carte{background:var(--bleu);border:1px solid var(--trait);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.carte ul{margin:0;padding-left:20px;color:#fff;font-weight:600}
+.carte li{margin:4px 0}
+.carte p{margin:0;color:var(--texte)}
+.etiquette{display:inline-block;align-self:flex-start;background:#0a3a63;color:#7fdcff;font-size:13px;font-weight:800;padding:5px 10px;border-radius:999px}
+.carte .lien{margin-top:auto;padding-top:8px}
+.alt{background:#0a1d42}
+.galerie{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.galerie figure{margin:0;background:var(--bleu);border:1px solid var(--trait);border-radius:16px;overflow:hidden}
+.galerie figcaption{padding:12px 14px;font-size:14px;font-weight:600;color:var(--texte)}
+.etapes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:n}
+.etape{background:var(--bleu);border:1px solid var(--trait);border-radius:18px;padding:22px}
+.etape b{display:block;color:var(--cyan);font-size:34px;font-weight:900;line-height:1}
+.contact{background:var(--action);border-radius:26px;padding:clamp(26px,5vw,48px);display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;align-items:center}
+.contact h2{margin-bottom:8px}
+.contact p{margin:0;font-size:18px}
+.numeros{display:flex;flex-direction:column;gap:12px}
+.numeros a{display:flex;align-items:center;gap:12px;background:#fff;color:#0b3a77;text-decoration:none;font-weight:900;font-size:clamp(22px,3vw,30px);padding:14px 20px;border-radius:16px}
+footer{padding:36px 0 90px;color:var(--texte);font-size:14px;text-align:center}
+.flottant{position:fixed;right:16px;bottom:16px;z-index:20;width:62px;height:62px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+@media (max-width:720px){nav{display:none}.barre img{height:38px}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="barre">
+    <a href="#accueil" aria-label="Retour à l'accueil"><img src="images/logo-bandeau.jpg" alt="Selma Digital Services"></a>
+    <nav aria-label="Menu principal">
+      <a href="#services">Services</a>
+      <a href="#realisations">Réalisations</a>
+      <a href="#demos">Démos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="accueil" id="accueil">
+  <div class="conteneur grille">
+    <div>
+      <p class="surtitre">Bertoua · partout au Cameroun</p>
+      <h1>Vos idées, on les rend <span>visibles.</span></h1>
+      <p class="intro">Banderoles, tasses, t-shirts floqués, logos, cartes de visite, sites web et applications. Vous nous dites ce que vous voulez, on s'occupe du reste.</p>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/237698507780?text=Bonjour%20Selma%20Digital%20Services%2C%20je%20voudrais%20un%20devis%20pour%20" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"></path></svg>
+          Devis gratuit sur WhatsApp</a>
+        <a class="btn clair" href="#realisations">Voir nos réalisations</a>
+      </div>
+    </div>
+    <div class="visuel"><img src="images/SDS-Main.jpg" alt="Affiche des services de Selma Digital Services" width="1080" height="1080"></div>
+  </div>
+</section>
+
+<section class="alt" id="services">
+  <div class="conteneur">
+    <p class="surtitre">Ce que nous faisons</p>
+    <h2>Trois métiers, un seul interlocuteur</h2>
+    <p class="intro">Pour un mariage, un deuil, un lancement de boutique ou la gestion de votre entreprise, vous n'avez plus besoin de courir chez plusieurs prestataires.</p>
+    <div class="cartes">
+      <article class="carte">
+        <h3>Impression et personnalisation</h3>
+        <ul>
+          <li>Banderoles et roll-ups</li>
+          <li>Tasses personnalisées</li>
+          <li>Agrandissement et cadres photo</li>
+          <li>Flocage de t-shirts, polos et survêtements</li>
+          <li>Fonds de scène, plaquettes, diplômes</li>
+        </ul>
+      </article>
+      <article class="carte">
+        <h3>Image de marque</h3>
+        <ul>
+          <li>Création de logo</li>
+          <li>Cartes de visite</li>
+          <li>Affiches et flyers</li>
+          <li>Visuels pour Facebook et WhatsApp</li>
+          <li>Spots vidéo avec voix off</li>
+        </ul>
+      </article>
+      <article class="carte">
+        <h3>Applications sur mesure</h3>
+        <ul>
+          <li>Sites vitrines et boutiques en ligne</li>
+          <li>Plateformes d'inscription</li>
+          <li>Applications Android</li>
+          <li>Logiciels de gestion pour ordinateur</li>
+          <li>Hébergement et nom de domaine</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="realisations">
+  <div class="conteneur">
+    <p class="surtitre">Ils nous ont fait confiance</p>
+    <h2>Quelques réalisations</h2>
+    <p class="intro">Des projets menés pour des institutions et des organisateurs d'événements de la Région de l'Est.</p>
+    <div class="cartes">
+      <article class="carte">
+        <span class="etiquette">Site web</span>
+        <h3>Foire aux métiers · SIME 2027</h3>
+        <p>Site officiel du Salon International des Métiers et de l'Emploi : inscriptions en ligne, espace partenaires, programme, actualités et assistant en ligne.</p>
+        <p class="lien"><a href="https://www.foireauxmetiers.com" target="_blank" rel="noopener">Visiter le site</a></p>
+      </article>
+      <article class="carte">
+        <span class="etiquette">Application web et Android</span>
+        <h3>Gestion d'un parc d'engins</h3>
+        <p>Pour chaque sortie d'engin : recettes, carburant, dépenses et montant net restant en caisse. Rapports imprimables, contrôle par la hiérarchie, version Android.</p>
+        <p class="lien"><a href="#demos">Voir la démo</a></p>
+      </article>
+      <article class="carte">
+        <span class="etiquette">Application web</span>
+        <h3>Suivi d'une formation du personnel</h3>
+        <p>Fiches numériques, évaluations, signature électronique, tableau de bord et rapport final en pourcentages pour le suivi d'agents en formation.</p>
+        <p class="lien" style="color:var(--texte)">Application interne, démonstration sur rendez-vous</p>
+      </article>
+      <article class="carte">
+        <span class="etiquette">Visuels d'événement</span>
+        <h3>CAMBESTO 2026</h3>
+        <p>Banderole de 7 m recto-verso, roll-ups, fond de scène de 5 m × 3 m, plaquette de présentation et diplômes des Olympiades de la formation professionnelle.</p>
+      </article>
+      <article class="carte">
+        <span class="etiquette">Site vitrine</span>
+        <h3>Modèles de sites pour restaurants</h3>
+        <p>Menu, photos, réservation et commande par WhatsApp. Le restaurateur choisit son modèle avant que l'on adapte le site à ses couleurs.</p>
+        <p class="lien"><a href="#demos">Voir la démo</a></p>
+      </article>
+      <article class="carte">
+        <span class="etiquette">Communication</span>
+        <h3>Spots vidéo publicitaires</h3>
+        <p>Spots courts pour Facebook, WhatsApp et les écrans d'événements, livrés avec voix off masculine et féminine.</p>
+      </article>
+    </div>
+    <h3 style="margin:44px 0 16px">Exemples de visuels</h3>
+    <div class="galerie">
+      <figure><img src="images/SDS-Impression.jpg" alt="Visuel impression et personnalisation" loading="lazy" width="1080" height="1080"><figcaption>Impression et personnalisation</figcaption></figure>
+      <figure><img src="images/SDS-Identite.jpg" alt="Visuel image de marque" loading="lazy" width="1080" height="1080"><figcaption>Image de marque</figcaption></figure>
+      <figure><img src="images/SDS-Applications.jpg" alt="Visuel applications sur mesure" loading="lazy" width="1080" height="1080"><figcaption>Applications sur mesure</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="demos">
+  <div class="conteneur">
+    <p class="surtitre">Essayez avant de commander</p>
+    <h2>Démos en accès libre</h2>
+    <p class="intro">Ouvrez une démo sur votre téléphone ou votre ordinateur. Les données affichées sont fictives, vous pouvez tout explorer sans risque.</p>
+    <div class="cartes">
+      <article class="carte">
+        <span class="etiquette">Application de gestion</span>
+        <h3>Gestion de parc d'engins</h3>
+        <p>Sorties d'engins, carburant, pannes, maintenance et bilan net de chaque location.</p>
+        <p class="lien"><a class="btn" href="https://emriscedric-gif.github.io/parc-engins/" target="_blank" rel="noopener">Ouvrir la démo</a></p>
+      </article>
+      <article class="carte">
+        <span class="etiquette">Site vitrine</span>
+        <h3>Sites pour restaurants</h3>
+        <p>Plusieurs modèles au choix, pensés d'abord pour le téléphone.</p>
+        <p class="lien"><a class="btn" href="https://maquettes-restaurants.pages.dev/" target="_blank" rel="noopener">Ouvrir la démo</a></p>
+      </article>
+      <article class="carte">
+        <span class="etiquette">Plateforme d'événement</span>
+        <h3>Site d'un salon de l'emploi</h3>
+        <p>Inscriptions des visiteurs et exposants, booking des stands, programme et actualités.</p>
+        <p class="lien"><a class="btn" href="https://www.foireauxmetiers.com" target="_blank" rel="noopener">Ouvrir le site</a></p>
+      </article>
+      <article class="carte">
+        <span class="etiquette">Votre projet</span>
+        <h3>Une démo pour votre activité</h3>
+        <p>Expliquez-nous votre besoin : on vous prépare une maquette à valider avant de lancer la réalisation.</p>
+        <p class="lien"><a class="btn clair" href="https://wa.me/237653070137?text=Bonjour%2C%20je%20voudrais%20une%20d%C3%A9mo%20pour%20mon%20activit%C3%A9%20%3A%20" target="_blank" rel="noopener">Demander ma démo</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="conteneur">
+    <p class="surtitre">Comment ça se passe</p>
+    <h2>Simple, du premier message à la livraison</h2>
+    <div class="etapes" style="margin-top:24px">
+      <div class="etape"><b>1</b><h3>Vous écrivez</h3><p style="margin:0;color:var(--texte)">Un message WhatsApp avec votre idée, une photo ou un modèle.</p></div>
+      <div class="etape"><b>2</b><h3>On vous propose</h3><p style="margin:0;color:var(--texte)">Devis gratuit et maquette à valider avant tout travail.</p></div>
+      <div class="etape"><b>3</b><h3>On réalise</h3><p style="margin:0;color:var(--texte)">Impression, conception ou développement, avec des points réguliers.</p></div>
+      <div class="etape"><b>4</b><h3>Vous recevez</h3><p style="margin:0;color:var(--texte)">Livraison à Bertoua ou envoi dans votre ville.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:0">
+  <div class="conteneur">
+    <div class="contact">
+      <div>
+        <h2>Parlons de votre projet</h2>
+        <p>Écrivez-nous sur WhatsApp, on vous répond rapidement avec un devis gratuit.</p>
+      </div>
+      <div class="numeros">
+        <a href="https://wa.me/237698507780" target="_blank" rel="noopener">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#25a35a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"></path></svg>
+          698 50 77 80</a>
+        <a href="https://wa.me/237653070137" target="_blank" rel="noopener">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#25a35a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"></path></svg>
+          653 07 01 37</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="conteneur">
+    <p style="margin:0 0 6px"><strong style="color:#fff">Selma Digital Services</strong> · Au service de votre transformation digitale</p>
+    <p style="margin:0">Bertoua, Région de l'Est, Cameroun · <a href="https://www.facebook.com/profile.php?id=61596690257755" target="_blank" rel="noopener">Notre page Facebook</a></p>
+  </div>
+</footer>
+
+<a class="flottant" href="https://wa.me/237698507780?text=Bonjour%20Selma%20Digital%20Services" target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp">
+  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"></path><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .8a4 4 0 0 1-2.1-2.1l.8-1-1-2z"></path></svg>
+</a>
+</body>
+</html>

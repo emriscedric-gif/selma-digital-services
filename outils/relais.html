@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><title>Envoi des images</title><meta name="robots" content="noindex"></head>
+<body style="font-family:Arial,sans-serif;padding:20px">
+<p id="etat">Préparation des images…</p>
+<script>
+// Outil interne : transmet les images du site à la fenêtre Facebook qui a ouvert cette page.
+(async () => {
+  const etat = document.getElementById('etat');
+  const noms = (new URLSearchParams(location.search).get('f') || '').split(',').filter(n => /^[A-Za-z0-9_.-]+\.(jpg|png)$/.test(n));
+  if (!window.opener) { etat.textContent = 'Aucune fenêtre à alimenter.'; return; }
+  for (const n of noms) {
+    const r = await fetch('../images/' + n);
+    const buf = await r.arrayBuffer();
+    window.opener.postMessage({ sds: true, nom: n, type: r.headers.get('content-type'), buf }, 'https://www.facebook.com', [buf]);
+  }
+  window.opener.postMessage({ sds: true, fini: true }, 'https://www.facebook.com');
+  etat.textContent = 'Images transmises (' + noms.length + ').';
+})();
+</script>
+</body>
+</html>
