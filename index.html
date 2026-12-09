@@ -18,7 +18,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--nuit);color:#fff;font-family:Montserrat,Arial,sans-serif;line-height:1.5}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:var(--cyan)}
 .conteneur{max-width:1140px;margin:0 auto;padding:0 20px}
 header{position:sticky;top:0;z-index:10;background:rgba(7,23,53,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--trait)}
@@ -63,6 +63,14 @@ h3{margin:0 0 8px;font-size:21px;font-weight:800}
 .numeros a{display:flex;align-items:center;gap:12px;background:#fff;color:#0b3a77;text-decoration:none;font-weight:900;font-size:clamp(22px,3vw,30px);padding:14px 20px;border-radius:16px}
 footer{padding:36px 0 90px;color:var(--texte);font-size:14px;text-align:center}
 .flottant{position:fixed;right:16px;bottom:16px;z-index:20;width:62px;height:62px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.carte .apercu{margin:-8px -8px 6px;border-radius:12px;overflow:hidden;border:1px solid var(--trait)}
+.prix{font-size:30px;font-weight:900;line-height:1.1;margin:4px 0 0}
+.prix small{display:block;font-size:14px;font-weight:600;color:var(--texte);margin-top:6px}
+.carte.vedette{border:2px solid var(--cyan)}
+.carte.vedette .etiquette{background:var(--cyan);color:var(--nuit)}
+.note{color:var(--texte);font-size:15px;margin:20px 0 0}
+.bientot{margin-top:26px;background:#0a3a63;border:1px dashed var(--cyan);border-radius:18px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.bientot p{margin:0;max-width:640px}
 @media (max-width:720px){nav{display:none}.barre img{height:38px}section{padding:52px 0}}
 </style>
 </head>
@@ -72,6 +80,7 @@ footer{padding:36px 0 90px;color:var(--texte);font-size:14px;text-align:center}
     <a href="#accueil" aria-label="Retour à l'accueil"><img src="images/logo-bandeau.jpg" alt="Selma Digital Services"></a>
     <nav aria-label="Menu principal">
       <a href="#services">Services</a>
+      <a href="#offres">Offres</a>
       <a href="#realisations">Réalisations</a>
       <a href="#demos">Démos</a>
       <a href="#contact">Contact</a>
@@ -90,7 +99,7 @@ footer{padding:36px 0 90px;color:var(--texte);font-size:14px;text-align:center}
         <a class="btn" href="https://wa.me/237698507780?text=Bonjour%20Selma%20Digital%20Services%2C%20je%20voudrais%20un%20devis%20pour%20" target="_blank" rel="noopener">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"></path></svg>
           Devis gratuit sur WhatsApp</a>
-        <a class="btn clair" href="#realisations">Voir nos réalisations</a>
+        <a class="btn clair" href="#offres">Voir nos offres</a>
       </div>
     </div>
     <div class="visuel"><img src="images/SDS-Main.jpg" alt="Affiche des services de Selma Digital Services" width="1080" height="1080"></div>
@@ -137,23 +146,80 @@ footer{padding:36px 0 90px;color:var(--texte);font-size:14px;text-align:center}
   </div>
 </section>
 
-<section id="realisations">
+<section id="offres">
+  <div class="conteneur">
+    <p class="surtitre">Pack visibilité</p>
+    <h2>Votre commerce sur internet, prêt en 2 semaines</h2>
+    <p class="intro">Restaurant, salon de coiffure, boutique ou cabinet : vos clients vous cherchent d'abord sur leur téléphone. On vous livre un site à votre nom, où ils voient vos produits et vous commandent directement sur WhatsApp.</p>
+    <div class="cartes">
+      <article class="carte">
+        <span class="etiquette">Départ</span>
+        <h3>Site vitrine</h3>
+        <p class="prix">75 000 FCFA<small>puis 25 000 FCFA par an</small></p>
+        <ul>
+          <li>Site d'une page adapté au téléphone</li>
+          <li>Vos photos, horaires et adresse</li>
+          <li>Bouton de commande WhatsApp</li>
+        </ul>
+        <p class="lien"><a class="btn clair" href="https://wa.me/237698507780?text=Bonjour%2C%20la%20formule%20D%C3%A9part%20du%20pack%20visibilit%C3%A9%20m%27int%C3%A9resse." target="_blank" rel="noopener">Choisir cette formule</a></p>
+      </article>
+      <article class="carte vedette">
+        <span class="etiquette">Commerce · la plus demandée</span>
+        <h3>Site, catalogue et logo</h3>
+        <p class="prix">150 000 FCFA<small>puis 40 000 FCFA par an</small></p>
+        <ul>
+          <li>Site avec catalogue de vos produits et prix</li>
+          <li>Commande WhatsApp article par article</li>
+          <li>Création ou reprise de votre logo</li>
+          <li>2 ou 3 modèles de cartes de visite</li>
+        </ul>
+        <p class="lien"><a class="btn" href="https://wa.me/237698507780?text=Bonjour%2C%20la%20formule%20Commerce%20du%20pack%20visibilit%C3%A9%20m%27int%C3%A9resse." target="_blank" rel="noopener">Choisir cette formule</a></p>
+      </article>
+      <article class="carte">
+        <span class="etiquette">Complet</span>
+        <h3>Tout, avec un spot vidéo</h3>
+        <p class="prix">250 000 FCFA<small>puis 50 000 FCFA par an</small></p>
+        <ul>
+          <li>Tout le contenu de la formule Commerce</li>
+          <li>Un spot vidéo pour Facebook et les statuts WhatsApp</li>
+          <li>Voix off masculine et féminine</li>
+        </ul>
+        <p class="lien"><a class="btn clair" href="https://wa.me/237698507780?text=Bonjour%2C%20la%20formule%20Compl%C3%A8te%20du%20pack%20visibilit%C3%A9%20m%27int%C3%A9resse." target="_blank" rel="noopener">Choisir cette formule</a></p>
+      </article>
+    </div>
+    <p class="note">Les frais annuels couvrent l'hébergement du site et les petites modifications (prix, photos, horaires). Paiement en MTN MoMo ou Orange Money. Pour un projet plus important, le devis est gratuit.</p>
+    <div class="bientot">
+      <p><strong style="color:#fff">Bientôt : votre catalogue en ligne à partir de 3 000 FCFA par mois.</strong> Vous ajoutez vos produits vous-même depuis votre téléphone, sans payer de site. Laissez votre nom pour être prévenu au lancement.</p>
+      <a class="btn clair" href="https://wa.me/237653070137?text=Bonjour%2C%20pr%C3%A9venez-moi%20au%20lancement%20du%20catalogue%20en%20ligne.%20Mon%20activit%C3%A9%20%3A%20" target="_blank" rel="noopener">Me prévenir</a>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="realisations">
   <div class="conteneur">
     <p class="surtitre">Ils nous ont fait confiance</p>
     <h2>Quelques réalisations</h2>
     <p class="intro">Des projets menés pour des institutions et des organisateurs d'événements de la Région de l'Est.</p>
     <div class="cartes">
       <article class="carte">
+        <div class="apercu"><img src="images/portfolio/sime-2027.jpg" alt="Site du SIME 2027 sur ordinateur et téléphone" loading="lazy" width="1600" height="1200"></div>
         <span class="etiquette">Site web</span>
         <h3>Foire aux métiers · SIME 2027</h3>
         <p>Site officiel du Salon International des Métiers et de l'Emploi : inscriptions en ligne, espace partenaires, programme, actualités et assistant en ligne.</p>
         <p class="lien"><a href="https://www.foireauxmetiers.com" target="_blank" rel="noopener">Visiter le site</a></p>
       </article>
       <article class="carte">
+        <div class="apercu"><img src="images/portfolio/bilengin.jpg" alt="Application de bilan des sorties d'engins sur ordinateur et téléphone" loading="lazy" width="1600" height="1200"></div>
         <span class="etiquette">Application web et Android</span>
         <h3>Gestion d'un parc d'engins</h3>
         <p>Pour chaque sortie d'engin : recettes, carburant, dépenses et montant net restant en caisse. Rapports imprimables, contrôle par la hiérarchie, version Android.</p>
         <p class="lien"><a href="#demos">Demander une démonstration</a></p>
+      </article>
+      <article class="carte">
+        <div class="apercu"><img src="images/portfolio/reliance-business.jpg" alt="Site du cabinet Reliance Business sur ordinateur et téléphone" loading="lazy" width="1600" height="1200"></div>
+        <span class="etiquette">Site institutionnel</span>
+        <h3>Reliance Business</h3>
+        <p>Site d'un cabinet de conseil installé à Yaoundé et Washington : présentation du cabinet, expertises, références, prise de contact et assistant en ligne.</p>
       </article>
       <article class="carte">
         <span class="etiquette">Application web</span>
@@ -187,7 +253,7 @@ footer{padding:36px 0 90px;color:var(--texte);font-size:14px;text-align:center}
   </div>
 </section>
 
-<section class="alt" id="demos">
+<section id="demos">
   <div class="conteneur">
     <p class="surtitre">Essayez avant de commander</p>
     <h2>Démos en accès libre</h2>
@@ -195,9 +261,10 @@ footer{padding:36px 0 90px;color:var(--texte);font-size:14px;text-align:center}
     <div class="cartes">
       <article class="carte">
         <span class="etiquette">Application de gestion</span>
-        <h3>Gestion de parc d'engins</h3>
-        <p>Sorties d'engins, carburant, pannes, maintenance et bilan net de chaque location.</p>
-        <p class="lien"><a class="btn clair" href="https://wa.me/237698507780?text=Bonjour%2C%20je%20voudrais%20une%20d%C3%A9monstration%20de%20l%27application%20de%20gestion%20de%20parc%20d%27engins" target="_blank" rel="noopener">Démonstration sur demande</a></p>
+        <h3>TerraFleet · parc d'engins</h3>
+        <p>Pour les loueurs d'engins et les entreprises de BTP : engins et chauffeurs par site, locations, carburant, pannes et maintenance. Abonnement à partir de 25 000 FCFA par mois.</p>
+        <p style="font-size:14px">La démo peut mettre une minute à s'ouvrir. Demandez vos identifiants de test sur WhatsApp.</p>
+        <p class="lien" style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" href="https://terrafleet-frontend.onrender.com" target="_blank" rel="noopener">Ouvrir la démo</a><a class="btn clair" href="https://wa.me/237698507780?text=Bonjour%2C%20je%20voudrais%20un%20acc%C3%A8s%20de%20d%C3%A9monstration%20%C3%A0%20TerraFleet" target="_blank" rel="noopener">Mes identifiants</a></p>
       </article>
       <article class="carte">
         <span class="etiquette">Site vitrine</span>
@@ -221,7 +288,7 @@ footer{padding:36px 0 90px;color:var(--texte);font-size:14px;text-align:center}
   </div>
 </section>
 
-<section>
+<section class="alt">
   <div class="conteneur">
     <p class="surtitre">Comment ça se passe</p>
     <h2>Simple, du premier message à la livraison</h2>
@@ -229,12 +296,12 @@ footer{padding:36px 0 90px;color:var(--texte);font-size:14px;text-align:center}
       <div class="etape"><b>1</b><h3>Vous écrivez</h3><p style="margin:0;color:var(--texte)">Un message WhatsApp avec votre idée, une photo ou un modèle.</p></div>
       <div class="etape"><b>2</b><h3>On vous propose</h3><p style="margin:0;color:var(--texte)">Devis gratuit et maquette à valider avant tout travail.</p></div>
       <div class="etape"><b>3</b><h3>On réalise</h3><p style="margin:0;color:var(--texte)">Impression, conception ou développement, avec des points réguliers.</p></div>
-      <div class="etape"><b>4</b><h3>Vous recevez</h3><p style="margin:0;color:var(--texte)">Livraison à Bertoua ou envoi dans votre ville.</p></div>
+      <div class="etape"><b>4</b><h3>Vous recevez</h3><p style="margin:0;color:var(--texte)">Livraison à Bertoua ou envoi dans votre ville. Paiement en Mobile Money.</p></div>
     </div>
   </div>
 </section>
 
-<section id="contact" style="padding-top:0">
+<section id="contact">
   <div class="conteneur">
     <div class="contact">
       <div>
