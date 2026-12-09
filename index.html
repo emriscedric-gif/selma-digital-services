@@ -108,6 +108,16 @@ footer{padding:40px 0 96px;color:var(--texte);font-size:14px;text-align:center;b
 .visionneuse img{max-width:min(1400px,100%);max-height:82vh;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
 .visionneuse p{margin:0;color:#dbe4f3;font-size:15px;text-align:center}
 .visionneuse button{position:absolute;top:16px;right:18px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+/* Protection des visuels */
+.galerie a,.banderole a,.visionneuse,#realisations .apercu{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.galerie img,.banderole img,.visionneuse img,#realisations .apercu img{-webkit-user-drag:none;user-drag:none;pointer-events:none}
+.galerie a,.banderole a,#realisations .apercu{position:relative}
+.galerie a::after,.banderole a::after,#realisations .apercu::after{content:"";position:absolute;inset:0;background:transparent}
+.visionneuse .cadre{position:relative;display:inline-block}
+.visionneuse .cadre::after{content:"";position:absolute;inset:0}
+body.protege .galerie img,body.protege .banderole img,body.protege .visionneuse img,body.protege #realisations .apercu img{filter:blur(22px) brightness(.6);transition:filter .1s}
+body.protege .galerie a,body.protege .banderole a{overflow:hidden}
+@media print{.galerie,.banderole,.visionneuse,#realisations .apercu{display:none!important}}
 @media (max-width:720px){nav{display:none}.barre img{height:38px}section{padding:60px 0}.accueil{padding:56px 0}}
 </style>
 </head>
@@ -285,20 +295,20 @@ footer{padding:40px 0 96px;color:var(--texte);font-size:14px;text-align:center;b
       <h3>Nos visuels réalisés</h3>
       <p>Impression grand format, identité visuelle et supports de communication livrés à nos clients, du SIME 2027 au CAMBESTO. Touchez une image pour l'agrandir.</p>
     </div>
-    <figure class="banderole"><a href="images/galerie/grand/cambesto-banderole.jpg" class="agrandir" data-titre="Banderole recto-verso de 7 m · CAMBESTO 2026"><img src="images/galerie/cambesto-banderole.jpg" alt="Banderole de 7 mètres du CAMBESTO 2026" loading="lazy" width="2400" height="274"></a><figcaption><strong>Banderole recto-verso de 7 m × 0,80 m</strong><span>CAMBESTO 2026 · DREFOP-Est</span></figcaption></figure>
+    <figure class="banderole"><a class="agrandir" data-src="images/galerie/grand/cambesto-banderole.jpg" role="button" tabindex="0" data-titre="Banderole recto-verso de 7 m · CAMBESTO 2026"><img src="images/galerie/cambesto-banderole.jpg" alt="Banderole de 7 mètres du CAMBESTO 2026" loading="lazy" width="2400" height="274"></a><figcaption><strong>Banderole recto-verso de 7 m × 0,80 m</strong><span>CAMBESTO 2026 · DREFOP-Est</span></figcaption></figure>
     <div class="galerie">
-      <figure><a href="images/galerie/grand/sime-logo-en-tete.jpg" class="agrandir" data-titre="Logo et papier à en-tête · SIME 2027 · 11e édition, Bertoua"><img src="images/galerie/sime-logo-en-tete.jpg" alt="Logo et papier à en-tête, SIME 2027 · 11e édition, Bertoua" loading="lazy" width="1200" height="900"></a><figcaption><strong>Logo et papier à en-tête</strong><span>SIME 2027 · 11e édition, Bertoua</span></figcaption></figure>
-      <figure><a href="images/galerie/grand/sime-couvertures.jpg" class="agrandir" data-titre="Couvertures du dossier technique et des termes de référence · SIME 2027 · 11e édition, Bertoua"><img src="images/galerie/sime-couvertures.jpg" alt="Couvertures du dossier technique et des termes de référence, SIME 2027 · 11e édition, Bertoua" loading="lazy" width="1200" height="900"></a><figcaption><strong>Couvertures du dossier technique et des termes de référence</strong><span>SIME 2027 · 11e édition, Bertoua</span></figcaption></figure>
-      <figure><a href="images/galerie/grand/sime-reseaux.jpg" class="agrandir" data-titre="Visuels pour Facebook et statuts WhatsApp · SIME 2027 · 11e édition, Bertoua"><img src="images/galerie/sime-reseaux.jpg" alt="Visuels pour Facebook et statuts WhatsApp, SIME 2027 · 11e édition, Bertoua" loading="lazy" width="1200" height="900"></a><figcaption><strong>Visuels pour Facebook et statuts WhatsApp</strong><span>SIME 2027 · 11e édition, Bertoua</span></figcaption></figure>
-      <figure><a href="images/galerie/grand/cambesto-fond-de-scene.jpg" class="agrandir" data-titre="Fond de scène 5 m × 3 m · CAMBESTO 2026 · DREFOP-Est"><img src="images/galerie/cambesto-fond-de-scene.jpg" alt="Fond de scène 5 m × 3 m, CAMBESTO 2026 · DREFOP-Est" loading="lazy" width="1200" height="900"></a><figcaption><strong>Fond de scène 5 m × 3 m</strong><span>CAMBESTO 2026 · DREFOP-Est</span></figcaption></figure>
-      <figure><a href="images/galerie/grand/cambesto-roll-ups.jpg" class="agrandir" data-titre="Trois roll-ups 85 × 200 cm · CAMBESTO 2026 · DREFOP-Est"><img src="images/galerie/cambesto-roll-ups.jpg" alt="Trois roll-ups 85 × 200 cm, CAMBESTO 2026 · DREFOP-Est" loading="lazy" width="1200" height="900"></a><figcaption><strong>Trois roll-ups 85 × 200 cm</strong><span>CAMBESTO 2026 · DREFOP-Est</span></figcaption></figure>
-      <figure><a href="images/galerie/grand/cambesto-plaquette.jpg" class="agrandir" data-titre="Plaquette de présentation · CAMBESTO 2026 · DREFOP-Est"><img src="images/galerie/cambesto-plaquette.jpg" alt="Plaquette de présentation, CAMBESTO 2026 · DREFOP-Est" loading="lazy" width="1200" height="900"></a><figcaption><strong>Plaquette de présentation</strong><span>CAMBESTO 2026 · DREFOP-Est</span></figcaption></figure>
-      <figure><a href="images/galerie/grand/cambesto-diplomes.jpg" class="agrandir" data-titre="Diplômes des Olympiades · CAMBESTO 2026 · DREFOP-Est"><img src="images/galerie/cambesto-diplomes.jpg" alt="Diplômes des Olympiades, CAMBESTO 2026 · DREFOP-Est" loading="lazy" width="1200" height="900"></a><figcaption><strong>Diplômes des Olympiades</strong><span>CAMBESTO 2026 · DREFOP-Est</span></figcaption></figure>
-      <figure><a href="images/galerie/grand/broline-logo.jpg" class="agrandir" data-titre="Logo · Broline Beauty · Bertoua"><img src="images/galerie/broline-logo.jpg" alt="Logo, Broline Beauty · Bertoua" loading="lazy" width="1200" height="900"></a><figcaption><strong>Logo</strong><span>Broline Beauty · Bertoua</span></figcaption></figure>
-      <figure><a href="images/galerie/grand/broline-cartes.jpg" class="agrandir" data-titre="Cartes de visite · Broline Beauty · Bertoua"><img src="images/galerie/broline-cartes.jpg" alt="Cartes de visite, Broline Beauty · Bertoua" loading="lazy" width="1200" height="900"></a><figcaption><strong>Cartes de visite</strong><span>Broline Beauty · Bertoua</span></figcaption></figure>
-      <figure><a href="images/galerie/grand/saco-group.jpg" class="agrandir" data-titre="Logo et carte de visite · SACO Group Entreprise"><img src="images/galerie/saco-group.jpg" alt="Logo et carte de visite, SACO Group Entreprise" loading="lazy" width="1200" height="900"></a><figcaption><strong>Logo et carte de visite</strong><span>SACO Group Entreprise</span></figcaption></figure>
-      <figure><a href="images/galerie/grand/dynace-flyer.jpg" class="agrandir" data-titre="Flyer produit · DYNACE Global · Triple Root"><img src="images/galerie/dynace-flyer.jpg" alt="Flyer produit, DYNACE Global · Triple Root" loading="lazy" width="1200" height="900"></a><figcaption><strong>Flyer produit</strong><span>DYNACE Global · Triple Root</span></figcaption></figure>
-      <figure><a href="images/galerie/grand/logos-clients.jpg" class="agrandir" data-titre="Logos · Ets Jade-Lise · Univers Agropastoral Service"><img src="images/galerie/logos-clients.jpg" alt="Logos, Ets Jade-Lise · Univers Agropastoral Service" loading="lazy" width="1200" height="900"></a><figcaption><strong>Logos</strong><span>Ets Jade-Lise · Univers Agropastoral Service</span></figcaption></figure>
+      <figure><a class="agrandir" data-src="images/galerie/grand/sime-logo-en-tete.jpg" role="button" tabindex="0" data-titre="Logo et papier à en-tête · SIME 2027 · 11e édition, Bertoua"><img src="images/galerie/sime-logo-en-tete.jpg" alt="Logo et papier à en-tête, SIME 2027 · 11e édition, Bertoua" loading="lazy" width="1200" height="900"></a><figcaption><strong>Logo et papier à en-tête</strong><span>SIME 2027 · 11e édition, Bertoua</span></figcaption></figure>
+      <figure><a class="agrandir" data-src="images/galerie/grand/sime-couvertures.jpg" role="button" tabindex="0" data-titre="Couvertures du dossier technique et des termes de référence · SIME 2027 · 11e édition, Bertoua"><img src="images/galerie/sime-couvertures.jpg" alt="Couvertures du dossier technique et des termes de référence, SIME 2027 · 11e édition, Bertoua" loading="lazy" width="1200" height="900"></a><figcaption><strong>Couvertures du dossier technique et des termes de référence</strong><span>SIME 2027 · 11e édition, Bertoua</span></figcaption></figure>
+      <figure><a class="agrandir" data-src="images/galerie/grand/sime-reseaux.jpg" role="button" tabindex="0" data-titre="Visuels pour Facebook et statuts WhatsApp · SIME 2027 · 11e édition, Bertoua"><img src="images/galerie/sime-reseaux.jpg" alt="Visuels pour Facebook et statuts WhatsApp, SIME 2027 · 11e édition, Bertoua" loading="lazy" width="1200" height="900"></a><figcaption><strong>Visuels pour Facebook et statuts WhatsApp</strong><span>SIME 2027 · 11e édition, Bertoua</span></figcaption></figure>
+      <figure><a class="agrandir" data-src="images/galerie/grand/cambesto-fond-de-scene.jpg" role="button" tabindex="0" data-titre="Fond de scène 5 m × 3 m · CAMBESTO 2026 · DREFOP-Est"><img src="images/galerie/cambesto-fond-de-scene.jpg" alt="Fond de scène 5 m × 3 m, CAMBESTO 2026 · DREFOP-Est" loading="lazy" width="1200" height="900"></a><figcaption><strong>Fond de scène 5 m × 3 m</strong><span>CAMBESTO 2026 · DREFOP-Est</span></figcaption></figure>
+      <figure><a class="agrandir" data-src="images/galerie/grand/cambesto-roll-ups.jpg" role="button" tabindex="0" data-titre="Trois roll-ups 85 × 200 cm · CAMBESTO 2026 · DREFOP-Est"><img src="images/galerie/cambesto-roll-ups.jpg" alt="Trois roll-ups 85 × 200 cm, CAMBESTO 2026 · DREFOP-Est" loading="lazy" width="1200" height="900"></a><figcaption><strong>Trois roll-ups 85 × 200 cm</strong><span>CAMBESTO 2026 · DREFOP-Est</span></figcaption></figure>
+      <figure><a class="agrandir" data-src="images/galerie/grand/cambesto-plaquette.jpg" role="button" tabindex="0" data-titre="Plaquette de présentation · CAMBESTO 2026 · DREFOP-Est"><img src="images/galerie/cambesto-plaquette.jpg" alt="Plaquette de présentation, CAMBESTO 2026 · DREFOP-Est" loading="lazy" width="1200" height="900"></a><figcaption><strong>Plaquette de présentation</strong><span>CAMBESTO 2026 · DREFOP-Est</span></figcaption></figure>
+      <figure><a class="agrandir" data-src="images/galerie/grand/cambesto-diplomes.jpg" role="button" tabindex="0" data-titre="Diplômes des Olympiades · CAMBESTO 2026 · DREFOP-Est"><img src="images/galerie/cambesto-diplomes.jpg" alt="Diplômes des Olympiades, CAMBESTO 2026 · DREFOP-Est" loading="lazy" width="1200" height="900"></a><figcaption><strong>Diplômes des Olympiades</strong><span>CAMBESTO 2026 · DREFOP-Est</span></figcaption></figure>
+      <figure><a class="agrandir" data-src="images/galerie/grand/broline-logo.jpg" role="button" tabindex="0" data-titre="Logo · Broline Beauty · Bertoua"><img src="images/galerie/broline-logo.jpg" alt="Logo, Broline Beauty · Bertoua" loading="lazy" width="1200" height="900"></a><figcaption><strong>Logo</strong><span>Broline Beauty · Bertoua</span></figcaption></figure>
+      <figure><a class="agrandir" data-src="images/galerie/grand/broline-cartes.jpg" role="button" tabindex="0" data-titre="Cartes de visite · Broline Beauty · Bertoua"><img src="images/galerie/broline-cartes.jpg" alt="Cartes de visite, Broline Beauty · Bertoua" loading="lazy" width="1200" height="900"></a><figcaption><strong>Cartes de visite</strong><span>Broline Beauty · Bertoua</span></figcaption></figure>
+      <figure><a class="agrandir" data-src="images/galerie/grand/saco-group.jpg" role="button" tabindex="0" data-titre="Logo et carte de visite · SACO Group Entreprise"><img src="images/galerie/saco-group.jpg" alt="Logo et carte de visite, SACO Group Entreprise" loading="lazy" width="1200" height="900"></a><figcaption><strong>Logo et carte de visite</strong><span>SACO Group Entreprise</span></figcaption></figure>
+      <figure><a class="agrandir" data-src="images/galerie/grand/dynace-flyer.jpg" role="button" tabindex="0" data-titre="Flyer produit · DYNACE Global · Triple Root"><img src="images/galerie/dynace-flyer.jpg" alt="Flyer produit, DYNACE Global · Triple Root" loading="lazy" width="1200" height="900"></a><figcaption><strong>Flyer produit</strong><span>DYNACE Global · Triple Root</span></figcaption></figure>
+      <figure><a class="agrandir" data-src="images/galerie/grand/logos-clients.jpg" role="button" tabindex="0" data-titre="Logos · Ets Jade-Lise · Univers Agropastoral Service"><img src="images/galerie/logos-clients.jpg" alt="Logos, Ets Jade-Lise · Univers Agropastoral Service" loading="lazy" width="1200" height="900"></a><figcaption><strong>Logos</strong><span>Ets Jade-Lise · Univers Agropastoral Service</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -383,18 +393,42 @@ footer{padding:40px 0 96px;color:var(--texte);font-size:14px;text-align:center;b
 </a>
 <div class="visionneuse" id="visionneuse" role="dialog" aria-modal="true" aria-label="Visuel agrandi">
   <button type="button" aria-label="Fermer">×</button>
-  <img alt="">
+  <div class="cadre"><img alt="" draggable="false"></div>
   <p></p>
 </div>
 <script>
 (function(){
   var v=document.getElementById('visionneuse'),im=v.querySelector('img'),tx=v.querySelector('p');
+  function ouvrir(a){im.src=a.dataset.src;im.alt=a.dataset.titre;tx.textContent=a.dataset.titre;v.classList.add('ouverte');}
   function fermer(){v.classList.remove('ouverte');im.removeAttribute('src');}
   document.querySelectorAll('a.agrandir').forEach(function(a){
-    a.addEventListener('click',function(e){e.preventDefault();im.src=a.getAttribute('href');im.alt=a.dataset.titre;tx.textContent=a.dataset.titre;v.classList.add('ouverte');});
+    a.addEventListener('click',function(e){e.preventDefault();ouvrir(a);});
+    a.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();ouvrir(a);}});
   });
-  v.addEventListener('click',function(e){if(e.target!==im)fermer();});
+  v.addEventListener('click',function(){fermer();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')fermer();});
+
+  /* Protection des visuels : pas de clic droit, pas de glisser, pas d'enregistrement */
+  var zones='.galerie,.banderole,.visionneuse,#realisations .apercu';
+  ['contextmenu','dragstart','selectstart'].forEach(function(t){
+    document.addEventListener(t,function(e){if(e.target.closest&&e.target.closest(zones))e.preventDefault();});
+  });
+  document.querySelectorAll('.galerie img,.banderole img,#realisations .apercu img').forEach(function(i){i.setAttribute('draggable','false');});
+
+  /* Floutage quand une capture est tentée ou que la page perd la main */
+  var b=document.body,minuteur;
+  function masquer(duree){b.classList.add('protege');clearTimeout(minuteur);if(duree)minuteur=setTimeout(function(){b.classList.remove('protege');},duree);}
+  function montrer(){clearTimeout(minuteur);b.classList.remove('protege');}
+  document.addEventListener('keydown',function(e){
+    var k=(e.key||'').toLowerCase();
+    if(k==='printscreen'||(e.metaKey&&e.shiftKey)||(e.ctrlKey&&(k==='s'||k==='p'||k==='u'))){e.preventDefault();masquer(2500);}
+  });
+  document.addEventListener('keyup',function(e){
+    if((e.key||'').toLowerCase()==='printscreen'){masquer(2500);try{var pr=navigator.clipboard&&navigator.clipboard.writeText('Visuel protégé · Selma Digital Services · 698 50 77 80');if(pr&&pr.catch)pr.catch(function(){});}catch(x){}}
+  });
+  window.addEventListener('blur',function(){masquer();});
+  window.addEventListener('focus',montrer);
+  document.addEventListener('visibilitychange',function(){if(document.hidden)masquer();else montrer();});
 })();
 </script>
 </body>
