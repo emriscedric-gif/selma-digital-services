@@ -55,7 +55,7 @@ h3{margin:0 0 6px;font-size:20px;font-weight:700;letter-spacing:-.2px}
 .etiquette{display:inline-block;align-self:flex-start;background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.25);color:#7dd3fc;font-size:12px;font-weight:600;letter-spacing:.3px;padding:4px 11px;border-radius:999px}
 .carte .lien{margin-top:auto;padding-top:10px}
 .alt{background:var(--nuit2);border-top:1px solid var(--trait);border-bottom:1px solid var(--trait)}
-.galerie{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.galerie{display:grid}
 .galerie figure{margin:0;background:var(--bleu);border:1px solid var(--trait);border-radius:16px;overflow:hidden}
 .galerie figcaption{padding:12px 14px;font-size:14px;font-weight:500;color:var(--texte)}
 .etapes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
@@ -89,6 +89,25 @@ footer{padding:40px 0 96px;color:var(--texte);font-size:14px;text-align:center;b
 .note{color:var(--texte);font-size:15px;margin:24px 0 0}
 .bientot{margin-top:28px;background:linear-gradient(135deg,rgba(56,189,248,.1),rgba(37,99,235,.06));border:1px solid rgba(56,189,248,.3);border-radius:20px;padding:24px 26px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
 .bientot p{margin:0;max-width:640px;color:var(--texte)}
+.galerie-tete{margin:56px 0 20px}
+.galerie-tete h3{font-size:26px;margin:0 0 6px}
+.galerie-tete p{margin:0;color:var(--texte);max-width:640px}
+.galerie{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.galerie figure,.banderole{margin:0;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid var(--trait);border-radius:18px;overflow:hidden;transition:transform .25s,border-color .25s}
+.galerie figure:hover,.banderole:hover{transform:translateY(-3px);border-color:rgba(148,180,255,.3)}
+.galerie a,.banderole a{display:block;cursor:zoom-in;background:#e6ebf3}
+.galerie img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s}
+.galerie figure:hover img{transform:scale(1.03)}
+.banderole{margin-bottom:18px}
+.banderole a{padding:14px;background:linear-gradient(180deg,#eef2f8,#d6deea)}
+.galerie figcaption,.banderole figcaption{padding:14px 16px;display:flex;flex-direction:column;gap:2px}
+.galerie figcaption strong,.banderole figcaption strong{color:#fff;font-size:15px;font-weight:600}
+.galerie figcaption span,.banderole figcaption span{color:var(--texte);font-size:13px}
+.visionneuse{position:fixed;inset:0;z-index:50;background:rgba(3,7,18,.92);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px;padding:20px}
+.visionneuse.ouverte{display:flex}
+.visionneuse img{max-width:min(1400px,100%);max-height:82vh;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.visionneuse p{margin:0;color:#dbe4f3;font-size:15px;text-align:center}
+.visionneuse button{position:absolute;top:16px;right:18px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-size:26px;line-height:1;cursor:pointer}
 @media (max-width:720px){nav{display:none}.barre img{height:38px}section{padding:60px 0}.accueil{padding:56px 0}}
 </style>
 </head>
@@ -262,11 +281,21 @@ footer{padding:40px 0 96px;color:var(--texte);font-size:14px;text-align:center;b
         <p>Spots courts pour Facebook, WhatsApp et les écrans d'événements, livrés avec voix off masculine et féminine.</p>
       </article>
     </div>
-    <h3 style="margin:44px 0 16px">Exemples de visuels</h3>
+    <div class="galerie-tete">
+      <h3>Nos visuels réalisés</h3>
+      <p>Impression grand format, identité visuelle et supports de communication livrés à nos clients. Touchez une image pour l'agrandir.</p>
+    </div>
+    <figure class="banderole"><a href="images/galerie/grand/cambesto-banderole.jpg" class="agrandir" data-titre="Banderole recto-verso de 7 m · CAMBESTO 2026"><img src="images/galerie/cambesto-banderole.jpg" alt="Banderole de 7 mètres du CAMBESTO 2026" loading="lazy" width="2400" height="274"></a><figcaption><strong>Banderole recto-verso de 7 m × 0,80 m</strong><span>CAMBESTO 2026 · DREFOP-Est</span></figcaption></figure>
     <div class="galerie">
-      <figure><img src="images/SDS-Impression.jpg" alt="Visuel impression et personnalisation" loading="lazy" width="1080" height="1080"><figcaption>Impression et personnalisation</figcaption></figure>
-      <figure><img src="images/SDS-Identite.jpg" alt="Visuel image de marque" loading="lazy" width="1080" height="1080"><figcaption>Image de marque</figcaption></figure>
-      <figure><img src="images/SDS-Applications.jpg" alt="Visuel applications sur mesure" loading="lazy" width="1080" height="1080"><figcaption>Applications sur mesure</figcaption></figure>
+      <figure><a href="images/galerie/grand/cambesto-fond-de-scene.jpg" class="agrandir" data-titre="Fond de scène 5 m × 3 m · CAMBESTO 2026 · DREFOP-Est"><img src="images/galerie/cambesto-fond-de-scene.jpg" alt="Fond de scène 5 m × 3 m, CAMBESTO 2026 · DREFOP-Est" loading="lazy" width="1200" height="900"></a><figcaption><strong>Fond de scène 5 m × 3 m</strong><span>CAMBESTO 2026 · DREFOP-Est</span></figcaption></figure>
+      <figure><a href="images/galerie/grand/cambesto-roll-ups.jpg" class="agrandir" data-titre="Trois roll-ups 85 × 200 cm · CAMBESTO 2026 · DREFOP-Est"><img src="images/galerie/cambesto-roll-ups.jpg" alt="Trois roll-ups 85 × 200 cm, CAMBESTO 2026 · DREFOP-Est" loading="lazy" width="1200" height="900"></a><figcaption><strong>Trois roll-ups 85 × 200 cm</strong><span>CAMBESTO 2026 · DREFOP-Est</span></figcaption></figure>
+      <figure><a href="images/galerie/grand/cambesto-plaquette.jpg" class="agrandir" data-titre="Plaquette de présentation · CAMBESTO 2026 · DREFOP-Est"><img src="images/galerie/cambesto-plaquette.jpg" alt="Plaquette de présentation, CAMBESTO 2026 · DREFOP-Est" loading="lazy" width="1200" height="900"></a><figcaption><strong>Plaquette de présentation</strong><span>CAMBESTO 2026 · DREFOP-Est</span></figcaption></figure>
+      <figure><a href="images/galerie/grand/cambesto-diplomes.jpg" class="agrandir" data-titre="Diplômes des Olympiades · CAMBESTO 2026 · DREFOP-Est"><img src="images/galerie/cambesto-diplomes.jpg" alt="Diplômes des Olympiades, CAMBESTO 2026 · DREFOP-Est" loading="lazy" width="1200" height="900"></a><figcaption><strong>Diplômes des Olympiades</strong><span>CAMBESTO 2026 · DREFOP-Est</span></figcaption></figure>
+      <figure><a href="images/galerie/grand/broline-logo.jpg" class="agrandir" data-titre="Logo · Broline Beauty · Bertoua"><img src="images/galerie/broline-logo.jpg" alt="Logo, Broline Beauty · Bertoua" loading="lazy" width="1200" height="900"></a><figcaption><strong>Logo</strong><span>Broline Beauty · Bertoua</span></figcaption></figure>
+      <figure><a href="images/galerie/grand/broline-cartes.jpg" class="agrandir" data-titre="Cartes de visite · Broline Beauty · Bertoua"><img src="images/galerie/broline-cartes.jpg" alt="Cartes de visite, Broline Beauty · Bertoua" loading="lazy" width="1200" height="900"></a><figcaption><strong>Cartes de visite</strong><span>Broline Beauty · Bertoua</span></figcaption></figure>
+      <figure><a href="images/galerie/grand/saco-group.jpg" class="agrandir" data-titre="Logo et carte de visite · SACO Group Entreprise"><img src="images/galerie/saco-group.jpg" alt="Logo et carte de visite, SACO Group Entreprise" loading="lazy" width="1200" height="900"></a><figcaption><strong>Logo et carte de visite</strong><span>SACO Group Entreprise</span></figcaption></figure>
+      <figure><a href="images/galerie/grand/dynace-flyer.jpg" class="agrandir" data-titre="Flyer produit · DYNACE Global · Triple Root"><img src="images/galerie/dynace-flyer.jpg" alt="Flyer produit, DYNACE Global · Triple Root" loading="lazy" width="1200" height="900"></a><figcaption><strong>Flyer produit</strong><span>DYNACE Global · Triple Root</span></figcaption></figure>
+      <figure><a href="images/galerie/grand/logos-clients.jpg" class="agrandir" data-titre="Logos · Ets Jade-Lise · Univers Agropastoral Service"><img src="images/galerie/logos-clients.jpg" alt="Logos, Ets Jade-Lise · Univers Agropastoral Service" loading="lazy" width="1200" height="900"></a><figcaption><strong>Logos</strong><span>Ets Jade-Lise · Univers Agropastoral Service</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -349,5 +378,21 @@ footer{padding:40px 0 96px;color:var(--texte);font-size:14px;text-align:center;b
 <a class="flottant" href="https://wa.me/237698507780?text=Bonjour%20Selma%20Digital%20Services" target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp">
   <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"></path><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .8a4 4 0 0 1-2.1-2.1l.8-1-1-2z"></path></svg>
 </a>
+<div class="visionneuse" id="visionneuse" role="dialog" aria-modal="true" aria-label="Visuel agrandi">
+  <button type="button" aria-label="Fermer">×</button>
+  <img alt="">
+  <p></p>
+</div>
+<script>
+(function(){
+  var v=document.getElementById('visionneuse'),im=v.querySelector('img'),tx=v.querySelector('p');
+  function fermer(){v.classList.remove('ouverte');im.removeAttribute('src');}
+  document.querySelectorAll('a.agrandir').forEach(function(a){
+    a.addEventListener('click',function(e){e.preventDefault();im.src=a.getAttribute('href');im.alt=a.dataset.titre;tx.textContent=a.dataset.titre;v.classList.add('ouverte');});
+  });
+  v.addEventListener('click',function(e){if(e.target!==im)fermer();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')fermer();});
+})();
+</script>
 </body>
 </html>
