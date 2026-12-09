@@ -67,8 +67,16 @@ footer{padding:36px 0 90px;color:var(--texte);font-size:14px;text-align:center}
 .prix{font-size:30px;font-weight:900;line-height:1.1;margin:4px 0 0}
 .prix small{display:block;font-size:14px;font-weight:600;color:var(--texte);margin-top:8px;line-height:1.45}
 .prix small b{display:block;color:#fff;font-size:17px;font-weight:800}
-.carte.vedette{border:2px solid var(--cyan)}
-.carte.vedette .etiquette{background:var(--cyan);color:var(--nuit)}
+.offre{--c:#8fb4e8;--c-fond:#13284f;--c-texte:#071735;position:relative;overflow:hidden;border-top:5px solid var(--c);padding-top:28px}
+.offre .etiquette{background:var(--c);color:var(--c-texte)}
+.offre .prix{color:var(--c)}
+.offre li::marker{color:var(--c)}
+.offre .btn{background:var(--c);color:var(--c-texte);border:2px solid var(--c)}
+.offre .btn:hover{filter:brightness(1.08);background:var(--c)}
+.offre.depart{--c:#8fb4e8}
+.offre.commerce{--c:#29c4f6;border:2px solid var(--c);border-top-width:5px;background:linear-gradient(180deg,#123a6e 0%,var(--bleu) 55%);box-shadow:0 18px 40px rgba(41,196,246,.18)}
+.offre.complet{--c:#f2b84b;border-color:#5a4a26;border-top-color:var(--c);background:linear-gradient(180deg,#2b2a3a 0%,var(--bleu) 55%)}
+@media (min-width:900px){.offre.commerce{transform:translateY(-12px)}}
 .note{color:var(--texte);font-size:15px;margin:20px 0 0}
 .bientot{margin-top:26px;background:#0a3a63;border:1px dashed var(--cyan);border-radius:18px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
 .bientot p{margin:0;max-width:640px}
@@ -153,7 +161,7 @@ footer{padding:36px 0 90px;color:var(--texte);font-size:14px;text-align:center}
     <h2>Votre commerce sur internet, prêt en 2 semaines</h2>
     <p class="intro">Restaurant, salon de coiffure, boutique ou cabinet : vos clients vous cherchent d'abord sur leur téléphone. On vous livre un site à votre nom, où ils voient vos produits et vous commandent directement sur WhatsApp.</p>
     <div class="cartes">
-      <article class="carte">
+      <article class="carte offre depart">
         <span class="etiquette">Départ</span>
         <h3>Site vitrine</h3>
         <p class="prix">100 000 FCFA<small><b>puis 10 000 FCFA par mois</b>ou 100 000 FCFA par an, 2 mois offerts</small></p>
@@ -162,9 +170,9 @@ footer{padding:36px 0 90px;color:var(--texte);font-size:14px;text-align:center}
           <li>Vos photos, horaires et adresse</li>
           <li>Bouton de commande WhatsApp</li>
         </ul>
-        <p class="lien"><a class="btn clair" href="https://wa.me/237698507780?text=Bonjour%2C%20la%20formule%20D%C3%A9part%20du%20pack%20visibilit%C3%A9%20m%27int%C3%A9resse." target="_blank" rel="noopener">Choisir cette formule</a></p>
+        <p class="lien"><a class="btn" href="https://wa.me/237698507780?text=Bonjour%2C%20la%20formule%20D%C3%A9part%20du%20pack%20visibilit%C3%A9%20m%27int%C3%A9resse." target="_blank" rel="noopener">Choisir cette formule</a></p>
       </article>
-      <article class="carte vedette">
+      <article class="carte offre commerce">
         <span class="etiquette">Commerce · la plus demandée</span>
         <h3>Site, catalogue et logo</h3>
         <p class="prix">150 000 FCFA<small><b>puis 15 000 FCFA par mois</b>ou 150 000 FCFA par an, 2 mois offerts</small></p>
@@ -176,8 +184,8 @@ footer{padding:36px 0 90px;color:var(--texte);font-size:14px;text-align:center}
         </ul>
         <p class="lien"><a class="btn" href="https://wa.me/237698507780?text=Bonjour%2C%20la%20formule%20Commerce%20du%20pack%20visibilit%C3%A9%20m%27int%C3%A9resse." target="_blank" rel="noopener">Choisir cette formule</a></p>
       </article>
-      <article class="carte">
-        <span class="etiquette">Complet</span>
+      <article class="carte offre complet">
+        <span class="etiquette">Complet · tout compris</span>
         <h3>Tout, avec un spot vidéo</h3>
         <p class="prix">250 000 FCFA<small><b>puis 20 000 FCFA par mois</b>ou 200 000 FCFA par an, 2 mois offerts</small></p>
         <ul>
@@ -185,7 +193,7 @@ footer{padding:36px 0 90px;color:var(--texte);font-size:14px;text-align:center}
           <li>Un spot vidéo pour Facebook et les statuts WhatsApp</li>
           <li>Voix off masculine et féminine</li>
         </ul>
-        <p class="lien"><a class="btn clair" href="https://wa.me/237698507780?text=Bonjour%2C%20la%20formule%20Compl%C3%A8te%20du%20pack%20visibilit%C3%A9%20m%27int%C3%A9resse." target="_blank" rel="noopener">Choisir cette formule</a></p>
+        <p class="lien"><a class="btn" href="https://wa.me/237698507780?text=Bonjour%2C%20la%20formule%20Compl%C3%A8te%20du%20pack%20visibilit%C3%A9%20m%27int%C3%A9resse." target="_blank" rel="noopener">Choisir cette formule</a></p>
       </article>
     </div>
     <p class="note">Le premier montant paie la réalisation du site. L'abonnement couvre ensuite l'hébergement et les petites modifications (prix, photos, horaires). En payant à l'année, vous avez 2 mois offerts. Paiement en MTN MoMo ou Orange Money. Pour un projet plus important, le devis est gratuit.</p>
