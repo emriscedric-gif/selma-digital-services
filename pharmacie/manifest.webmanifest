@@ -1,0 +1,21 @@
+{
+  "name": "Pharmacie – Centre de Santé Lumière de l'Est",
+  "short_name": "Pharmacie CSLE",
+  "description": "Gestion de la pharmacie : ventes, caisse, stock, péremptions et suivi du propriétaire.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B3D5C",
+  "theme_color": "#0B3D5C",
+  "orientation": "any",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Caisse du comptoir", "url": "./index.html?appareil=ordinateur" },
+    { "name": "Téléphone du propriétaire", "url": "./index.html?appareil=telephone" }
+  ]
+}
